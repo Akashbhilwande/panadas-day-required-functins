@@ -405,7 +405,8 @@ In real-world datasets, you often need to combine multiple tables. Pandas provid
 
 ---
 
-### 🔹 1. Merging DataFrames (like SQL JOINs)  
+
+###🔹 1. Merging DataFrames (like SQL JOINs)  
 
 Use `pd.merge()` to combine DataFrames on common keys.  
 
